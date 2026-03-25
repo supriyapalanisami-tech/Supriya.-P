@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Supriya Portfolio</title>
+    <style>
+        body {
+            background-color: #0d1117;
+            color: white;
+            font-family: Arial;
+            text-align: center;
+        }
+        h1 {
+            color: #00ffcc;
+            margin-top: 40px;
+        }
+        .box {
+            border: 2px solid #00ffcc;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 12px;
+        }
+        a {
+            color: #00ffcc;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🔥 Hi, I'm Supriya.P</h1>
+    <p>👩‍🎓 Engineering Student</p>
+    <p>💻 Learning Coding & Technology</p>
+
+    <div class="box">
+        <h2>📌 About Me</h2>
+        <p>I am a passionate engineering student.</p>
+        <p>I love learning new technologies and improving my skills.</p>
+    </div>
+
+    <div class="box">
+        <h2>⚙️ Skills</h2>
+        <p>💻 Programming Basics</p>
+        <p>📊 Academic Projects</p>
+        <p>🧠 Problem Solving</p>
+    </div>
+
+    <div class="box">
+        <h2>🚀 Projects</h2>
+        <p>📘 College Mini Projects</p>
+        <p>📊 Assignments & Works</p>
+    </div>
+
+    <div class="box">
+        <h2>📞 Contact</h2>
+        <p>📱 Mobile: 8610153802</p>
+        <p>📧 Email: supriyapalanisami@gmail.com</p>
+        <p>🌐 GitHub: 
+            <a href="#">Add your GitHub link here</a>
+        </p>
+    </div>
+
+    <p>😎 Thanks for visiting my website!</p>
+
+</body>
+</html>
